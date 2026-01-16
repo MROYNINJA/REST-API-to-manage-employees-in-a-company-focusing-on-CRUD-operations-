@@ -1,4 +1,3 @@
-
 # Employee Management REST API
 
 This project is a RESTful API built using **FastAPI** to manage employees in a company.
